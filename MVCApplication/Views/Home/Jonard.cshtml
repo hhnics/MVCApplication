@@ -1,0 +1,116 @@
+﻿@model MVCApplication.Models.Collaborators
+
+@{
+    Layout = null;
+    ViewData["Jonard"] = "Jonard Profile";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Jonard's Portfolio</title>
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="~/css/Jonard.css" asp-append-version="true" />>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="left">
+            <a href="/">Jonard B. Roldan</a>
+        </div>
+
+        <div class="right">
+            <a href="" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+
+            <a href="mailto:jonardroldan523@gmail.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+        </div>
+    </nav> 
+
+    <!-- Main Content -->
+<main>
+    <section class="hero">
+        <div class="text">
+    <h2>@Model.fullName</h2>
+    
+    <div class="info">
+        <p><strong>Student Id:</strong> @Model.studentId</p>
+        <p><strong>Address   :</strong> @Model.address</p>
+        <p><strong>School    :</strong> @Model.school</p>
+    </div>
+
+    <div class="links">
+        <a href="#skills">
+            <i class="fa-solid fa-code"></i>
+            <span>Skills</span>
+        </a>
+        <a href="#goals">
+            <i class="fa-solid fa-bullseye"></i>
+            <span>Goals</span>
+        </a>
+        
+    </div>
+</div>
+
+        <div class="headshot">
+            <img src="~/images/Jonard_1x1.jpg" alt="Jonard Roldan Headshot">
+        </div>
+    </section>
+
+    <!-- MAIN SECTION 2: SKILLS -->
+    <section id="skills" class="skills"> 
+        <h2>Skills</h2>
+
+            <div class="cells">
+                <div class="cell">
+                    <img src="https://cdn-icons-png.magnific.com/256/174/174854.png?semt=ais_white_label" alt="HTML Logo">
+                    <span>HTML</span>
+                </div>
+
+                <div class="cell">
+                    <img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" alt="CSS Logo">
+                    <span>CSS</span>
+                </div>
+
+                <div class="cell">
+                    <img src="https://cdn-icons-png.flaticon.com/256/25/25231.png" alt="Github Logo">
+                    <span>Github</span>
+                </div>
+
+                <div class="cell">
+                    <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Git Logo">
+                    <span>Git</span>
+                </div>
+
+                <div class="cell">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1920px-C_Programming_Language.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="C Logo">
+                    <span>C</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- MAIN SECTION 3: GOALS -->
+        <section id="goals" class="goals">
+            <div class="goals">
+                <h2>Goals</h2>
+                <p>I want to be a software developer. Gain different experience from different companies and level-up my knowledge in the world of technology.</p>
+            </div>
+        </section>
+</main>
+</body>
+</html>
