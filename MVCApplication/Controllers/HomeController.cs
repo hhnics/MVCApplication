@@ -1,5 +1,4 @@
 using System.Diagnostics;
-using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using MVCApplication.Models;
 
@@ -9,6 +8,9 @@ namespace MVCApplication.Controllers
     {
         public IActionResult Index()
         {
+            
+
+
             return View();
         }
 
@@ -16,19 +18,13 @@ namespace MVCApplication.Controllers
         {
             return View();
         }
-        public IActionResult Profile()
+
+        public IActionResult Jonard()
         {
-            Profile Raphael = new Profile
-            {
-                FirstName = "Raphael Joachim",
-                MiddleName = "Gonzales",
-                LastName = "Alafriz",
-                SchoolName = "Polytechnic University of the Philippines",
-                Birthday = "October 26, 2005",
-                Address = "Taguig City",
-                Occupation = "Student"
-            };
-            return View(Raphael);
+           
+            Collaborators member1 = new Collaborators("Jonard", "Bones", "Roldan", "2025-02569-MN-0", "Antipolo City", "Polytechnic University of the Philippines");
+
+            return View(member1);
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
