@@ -1,0 +1,198 @@
+﻿body {
+    background-color: #f6f6f6;
+}
+
+.profile-page {
+    max-width: 950px;
+    margin: 40px auto;
+}
+
+/* HEADER */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.profile-photo-container {
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-intro h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.profile-course {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.profile-school {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.profile-description {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* SECTIONS */
+
+.profile-section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.profile-section h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.profile-section > p {
+    color: #555;
+    line-height: 1.7;
+}
+
+
+/* PERSONAL INFORMATION */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.info-box {
+    background: #f6f6f6;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.info-box p {
+    margin: 0;
+}
+
+.info-label {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 5px !important;
+}
+
+
+/* INTERESTS */
+
+.interest-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.interest-list span {
+    background: #eeeeee;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.skill-box {
+    background: #f6f6f6;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.skill-box h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.skill-box p {
+    color: #666;
+    margin: 0;
+}
+
+
+/* SOCIALS */
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    background: #212529;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.social-links a:hover {
+    background: #495057;
+    color: white;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .profile-page {
+        margin: 20px auto;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .profile-photo {
+        width: 140px;
+        height: 140px;
+    }
+
+    .profile-intro h1 {
+        font-size: 29px;
+    }
+
+    .info-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-section {
+        padding: 25px 20px;
+    }
+}
